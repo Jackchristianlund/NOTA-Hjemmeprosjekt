@@ -2,7 +2,7 @@
 
 A markdown notes app that runs entirely in the browser. No accounts, no server, no build step — open the file and start writing.
 
-**[jackchristianlund.github.io/NOTA-Hjemmeprosjekt](https://jackchristianlund.github.io/NOTA-Hjemmeprosjekt/)**
+**[Live Demo](https://jackchristianlund.github.io/NOTA-Hjemmeprosjekt/)**
 
 Built this because I wanted something fast and offline-capable with a clean dark UI. Notes persist in `localStorage` so nothing ever gets sent anywhere.
 
