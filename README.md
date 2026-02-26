@@ -20,7 +20,9 @@ Built this because I wanted something fast and offline-capable with a clean dark
 
 ## usage
 
-Just open `index.html` in your browser.
+Open the live version at **[jackchristianlund.github.io/NOTA-Hjemmeprosjekt](https://jackchristianlund.github.io/NOTA-Hjemmeprosjekt/)** — works on any device, no setup needed.
+
+Or run it locally:
 
 ```bash
 git clone https://github.com/Jackchristianlund/NOTA-Hjemmeprosjekt.git
