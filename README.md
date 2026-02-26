@@ -2,7 +2,7 @@
 
 A markdown notes app that runs entirely in the browser. No accounts, no server, no build step — open the file and start writing.
 
-**[jackchristianlund.github.io/nota](https://jackchristianlund.github.io/nota/)**
+**[jackchristianlund.github.io/NOTA-Hjemmeprosjekt](https://jackchristianlund.github.io/NOTA-Hjemmeprosjekt/)**
 
 Built this because I wanted something fast and offline-capable with a clean dark UI. Notes persist in `localStorage` so nothing ever gets sent anywhere.
 
@@ -23,8 +23,8 @@ Built this because I wanted something fast and offline-capable with a clean dark
 Just open `index.html` in your browser.
 
 ```bash
-git clone https://github.com/jackchristianlund/nota.git
-cd nota
+git clone https://github.com/Jackchristianlund/NOTA-Hjemmeprosjekt.git
+cd NOTA-Hjemmeprosjekt
 open index.html
 ```
 
